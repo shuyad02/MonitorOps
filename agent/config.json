@@ -1,0 +1,5 @@
+{
+    "server_id": "05630bf4-3ce8-4747-a59a-45e8df13ee13",
+    "api_url": "http://127.0.0.1:8000/api/metrics/",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxODEzMjM5NTM2LCJpYXQiOjE3ODE3MDM1MzYsImp0aSI6ImNjMjNiNjM3MmNjODQ0ZDg5ZThiZDBlOTFlMzMyMjQ2IiwidXNlcl9pZCI6IjhlNWEyNDI5LWY0NjQtNDlhNC05YWYxLWQ4OTk5NzkwMjA3NSJ9.Beq67uWVOsXwkxM5B7sDzokPN3LhRNNMoHDqj-8v3as"
+}
